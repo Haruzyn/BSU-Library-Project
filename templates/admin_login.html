@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="box2">
+  <h3>Mission:</h3>
+  <p>
+    Batangas State University is committed to producing leaders by providing a 21st-century learning environment through innovations in education, multidisciplinary research, and community and industry partnerships. The mission emphasizes nurturing the spirit of nationhood, propelling the national economy, and engaging the world for sustainable development. The university aims to be a leading producer of researchers, scholars, and innovators, delivering dynamic curricula responsive to industry needs and conducting high-impact research that contributes to national development.
+  </p>
+  <blockquote>“Empowering minds, shaping the nation the Red Spartan way.”</blockquote>
+  <button>Learn more.</button>
+</div>
+
+<div class="center-box">
+  <div class="login-content">
+    <img src="{{ url_for('static', filename='logo2.png') }}" class="login-logo" alt="BSU Logo">
+    <h3>Admin Login</h3>
+
+    <form id="loginForm" action="{{ url_for('admin_login') }}" method="POST">
+      <label for="adminEmail">Enter Admin Email:</label>
+      <input type="text" id="adminEmail" name="adminEmail" placeholder="Enter Admin Email"><br>
+
+      <label for="adminPassword">Enter Admin Password:</label>
+      <input type="password" id="adminPassword" name="adminPassword" placeholder="Enter Admin Password"><br>
+
+      <button type="submit" id="adminButton" class="login-btn">Login</button>
+
+      {% if error %}
+        <p style="color:rgb(0, 0, 0);">{{ error }}</p>
+      {% endif %}
+    </form>
+  </div>
+</div>
+
+
+<script src="{{ url_for('static', filename='js/admin_login.js') }}"></script>
+
+{% endblock %}

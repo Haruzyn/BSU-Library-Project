@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="box2">
+  <h3>Mission:</h3>
+  <p>
+    Batangas State University is committed to producing leaders by providing a 21st-century learning environment through innovations in education, multidisciplinary research, and community and industry partnerships. The mission emphasizes nurturing the spirit of nationhood, propelling the national economy, and engaging the world for sustainable development. The university aims to be a leading producer of researchers, scholars, and innovators, delivering dynamic curricula responsive to industry needs and conducting high-impact research that contributes to national development.
+  </p>
+  <blockquote>“Empowering minds, shaping the nation the Red Spartan way.”</blockquote>
+  <button>Learn more.</button>
+</div>
+
+<div class="center-box">
+  <div class="login-content">
+    <img src="{{ url_for('static', filename='logo2.png') }}" class="login-logo" alt="BSU Logo">
+    <h3>Student Login</h3>
+
+    <form id="studentLoginForm" action="{{ url_for('student_login') }}" method="POST">
+
+      <label for="studentGsuite">Enter Student G-Suite:</label>
+      <input 
+        type="text" 
+        id="studentGsuite" 
+        name="studentGsuite" 
+        placeholder="Enter Student G-Suite"><br>
+
+      <label for="studentSrCode">Enter Student SR-Code:</label>
+      <input type="password" id="studentSrCode" name="studentSrCode" placeholder="Enter Student SR_Code"><br>
+      <button type="submit" id="studentButton" class="login-btn">Login</button>
+      {% if error %}
+        <p style="color:rgb(0,0,0);">{{ error }}</p>
+      {% endif %}
+
+    </form>
+  </div>
+</div>
+
+{% endblock %}

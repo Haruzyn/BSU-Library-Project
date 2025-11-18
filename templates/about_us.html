@@ -1,0 +1,48 @@
+{% extends "homepage.html" %}
+
+{% block content %}
+
+<div class="team-container">
+
+    <div class="profile-card">
+        <div class="profile-frame">
+            <img src="{{ url_for('static', filename='matanguihan.jpg') }}" alt="">
+        </div>
+        <div class="name">Matanguihan,<br>Alysson Gabriel C.</div>
+    </div>
+
+    <div class="profile-card">
+        <div class="profile-frame">
+            <img src="{{ url_for('static', filename='mendoza.jfif') }}" alt="">
+        </div>
+        <div class="name">Miranda,<br>Angelo Kerbie</div>
+    </div>
+
+    <div class="profile-card">
+        <div class="profile-frame">
+            <img src="{{ url_for('static', filename='mendoza.jfif') }}" alt="">
+        </div>
+        <div class="name">Mendoza,<br>Karen Celine</div>
+    </div>
+
+    <div class="profile-card">
+        <div class="profile-frame">
+            <img src="{{ url_for('static', filename='images/placeholder.png') }}" alt="">
+        </div>
+        <div class="name">Munlawin,<br>Tristan Jay</div>
+    </div>
+
+</div>
+
+<div class="welcome">
+    <p>
+        <strong>Welcome to the Batangas State University Online Library Management System!</strong><br>
+      This system provides students, faculty, and staff with convenient access to the library’s resources anytime. 
+      It is designed to support book borrowing, returning, and tracking of library materials. With just a
+       few clicks, users can easily manage their library transactions promoting efficiency, accessibility, and a smoother 
+       learning experience for everyone.
+    </p>
+</div>
+
+
+{% endblock %}
